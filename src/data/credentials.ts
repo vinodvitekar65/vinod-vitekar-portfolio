@@ -1,6 +1,7 @@
 export const certifications = [
-  { title: 'Geo-data Sharing and Cyber Security', issuer: 'Indian Space Research Organisation (ISRO)' },
-  { title: 'Power BI for Business Applications', issuer: 'Microsoft Elevate' },
+  { title: 'Microsoft Fabric Certification', issuer: 'Microsoft Learn', pdf: '/certificates/microsoft-fabric-certification.pdf' },
+  { title: 'Power BI for Business Applications', issuer: 'Microsoft Elevate', pdf: '/certificates/power-bi-business-applications.pdf' },
+  { title: 'Geo-data Sharing and Cyber Security', issuer: 'Indian Space Research Organisation (ISRO)', pdf: '/certificates/isro-geo-data-sharing-cyber-security.pdf' },
 ];
 
 export const education = {
