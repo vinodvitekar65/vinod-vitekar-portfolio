@@ -10,5 +10,5 @@ export const site = {
   headline:
     'Aspiring Data Analyst / Data Engineer with hands-on experience in analytics, big data processing, ETL workflows, and business-facing dashboards.',
   description:
-    'Vinod Vitekar is an aspiring Data Analyst and Data Engineer working with Python, SQL, PySpark, Hadoop, Power BI, and Tableau.',
+    'Vinod Vitekar is an aspiring Data Analyst and Data Engineer working with Python, SQL, PySpark, Hadoop, Microsoft Fabric, Databricks, Power BI, and Tableau.',
 };
